@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Yousef Harby — Full-Stack Programmer, Media Buyer &amp; Graphic Designer</title>
+  <meta name="description" content="Yousef Harby takes brands from zero to scale, alone: website, store, branding, ads and order automation. Your one-person online department.">
+  <meta name="author" content="Yousef Harby">
+  <meta name="theme-color" content="#070707">
+  <meta name="color-scheme" content="dark">
+  <!-- [EDIT] update these two URLs if you deploy somewhere other than github.com/yousefharby/new -->
+  <link rel="canonical" href="https://yousefharby.github.io/new/">
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Yousef Harby">
+  <meta property="og:title" content="Yousef Harby — Your one-person online department">
+  <meta property="og:description" content="Full-stack programmer, media buyer and graphic designer. Website, store, branding, ads and order automation — from zero to scale.">
+  <meta property="og:url" content="https://yousefharby.github.io/new/">
+  <meta property="og:image" content="https://yousefharby.github.io/new/public/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Yousef Harby — portfolio">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_EG">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Yousef Harby — Your one-person online department">
+  <meta name="twitter:description" content="Full-stack programmer, media buyer and graphic designer. Website, store, branding, ads and order automation — from zero to scale.">
+  <meta name="twitter:image" content="https://yousefharby.github.io/new/public/og-image.jpg">
+
+  <!-- Icons -->
+  <link rel="icon" type="image/svg+xml" href="public/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="public/icon-32.png">
+  <link rel="apple-touch-icon" href="public/icon-180.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Fonts (self-hosted) -->
+  <link rel="preload" href="public/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="public/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="public/photo/yousef-cutout.webp" as="image" type="image/webp" fetchpriority="high">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="src/css/tokens.css">
+  <link rel="stylesheet" href="src/css/base.css">
+  <link rel="stylesheet" href="src/css/sections.css">
+  <link rel="stylesheet" href="src/css/motion.css">
+
+  <script>
+    /* Progressive enhancement: the preloader and every scroll reveal only
+       exist when JavaScript runs. Without it the page is plain, readable HTML. */
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('is-loading');
+      try {
+        var q = new URLSearchParams(location.search).get('lang');
+        var saved = q || localStorage.getItem('yh-lang');
+        if (saved === 'ar' || saved === 'en') {
+          d.dataset.lang = saved;
+          d.lang = saved;
+          d.dir = saved === 'ar' ? 'rtl' : 'ltr';
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Yousef Harby",
+    "jobTitle": "Full-Stack Programmer, Media Buyer, Graphic Designer",
+    "description": "I take any brand from zero to scale, alone — website, store, branding, ads and order automation.",
+    "url": "https://yousefharby.github.io/new/",
+    "telephone": "+201146164155",
+    "address": { "@type": "PostalAddress", "addressCountry": "EG" },
+    "knowsLanguage": ["en", "ar"],
+    "sameAs": ["https://wa.me/201146164155", "https://t.me/YHdevelopment"]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#work" data-i18n="a11y.skip">Skip to projects</a>
+
+  <!-- ───────────── icon sprite ───────────── -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-ne" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M20 12H4M10 6l-6 6 6 6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 0l2.7 9.3L24 12l-9.3 2.7L12 24l-2.7-9.3L0 12l9.3-2.7z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></symbol>
+    <symbol id="i-diamond" viewBox="0 0 24 24"><path d="M12 2l8 9-8 11-8-11z"/><path d="M4 11h16"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10z"/><path d="M14.5 6.5l3 3"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M8.5 7L3 12l5.5 5M15.5 7l5.5 5-5.5 5"/></symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M4 10v4a1 1 0 0 0 1 1h2l7 4V5L7 9H5a1 1 0 0 0-1 1z"/><path d="M18 9a4 4 0 0 1 0 6"/></symbol>
+    <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="11" rx="2.5"/><path d="M12 8V4.5M9.5 13v1.5M14.5 13v1.5M9 19v2M15 19v2"/><circle cx="12" cy="3.5" r="1"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M12 2c3.5 2.5 5 6 5 10l-2.5 3h-5L7 12c0-4 1.5-7.5 5-10z"/><circle cx="12" cy="9.5" r="1.8"/><path d="M9.5 15l-1 4 3.5-1.5 3.5 1.5-1-4"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.5a1 1 0 0 0 1 .8h8.6a1 1 0 0 0 1-.8L20 7H6"/><circle cx="9.5" cy="19" r="1.2"/><circle cx="16.5" cy="19" r="1.2"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3h3L11 7.5l-2 1.5a12 12 0 0 0 6 6l1.5-2 4.5 1.5v3a2.5 2.5 0 0 1-2.7 2.5A17 17 0 0 1 4 5.7 2.5 2.5 0 0 1 6.5 3z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></symbol>
+    <symbol id="i-yh" viewBox="0 0 2048 2048"><rect width="2048" height="2048" rx="430" fill="#E10600"/><g fill="#0A0A0A" transform="translate(274 1738) scale(.812 -.812)"><path d="M291 0V579L10 1760H359L457 1164L555 1760H903L623 579V0Z"/><path transform="translate(904)" d="M78 0V1760H428V1131H594V1760H944V0H594V798H428V0Z"/></g></symbol>
+  </svg>
+
+  <!-- ───────────── preloader ───────────── -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <p class="preloader__brand">YOUSEF HARBY</p>
+      <p class="preloader__label">PORTFOLIO</p>
+      <p class="preloader__count"><span id="preloaderCount">000</span></p>
+      <div class="preloader__bar"><i id="preloaderBar"></i></div>
+    </div>
+  </div>
+  <div class="wipe" id="wipe" aria-hidden="true"></div>
+
+  <!-- ───────────── ambient layers ───────────── -->
+  <div class="bg-fx" id="bgFx" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><i id="scrollProgress"></i></div>
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__dot"></span>
+    <span class="cursor__ring"><span class="cursor__label">VIEW</span></span>
+  </div>
+
+  <!-- ───────────── top bar ───────────── -->
+  <header class="topbar" id="topbar">
+    <div class="topbar__inner">
+      <a class="topbar__brand" href="#top" aria-label="Yousef Harby — home">
+        <svg class="mark" aria-hidden="true"><use href="#i-yh"/></svg>
+        <span class="topbar__brand-name">YOUSEF HARBY</span>
+      </a>
+
+      <a class="topbar__roles" href="#top">
+        <span class="topbar__role topbar__role--red" data-i18n="top.role1">FULL-STACK PROGRAMMER</span>
+        <span class="topbar__role" data-i18n="top.role2">MEDIA BUYER • GRAPHIC DESIGNER</span>
+      </a>
+
+      <nav class="topbar__nav" aria-label="Primary">
+        <a href="#work" data-i18n="nav.work">Work</a>
+        <a href="#systems" data-i18n="nav.systems">Systems</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <p class="topbar__status">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span data-i18n="top.status">AVAILABLE FOR FREELANCE</span>
+        <svg class="spark" aria-hidden="true"><use href="#i-spark"/></svg>
+      </p>
+
+      <button class="lang" id="langToggle" type="button" aria-label="Switch language to Arabic" data-i18n-aria="a11y.lang">
+        <span class="lang__opt" data-lang="en">EN</span>
+        <span class="lang__sep" aria-hidden="true">/</span>
+        <span class="lang__opt" data-lang="ar">AR</span>
+      </button>
+
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu" data-i18n-aria="a11y.menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ───────────── mobile menu ───────────── -->
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu__nav" aria-label="Mobile">
+      <a href="#work"><span class="menu__idx">01</span><span data-i18n="nav.work">Work</span></a>
+      <a href="#systems"><span class="menu__idx">02</span><span data-i18n="nav.systems">Systems</span></a>
+      <a href="#services"><span class="menu__idx">03</span><span data-i18n="nav.services">Services</span></a>
+      <a href="#about"><span class="menu__idx">04</span><span data-i18n="nav.about">About</span></a>
+      <a href="#contact"><span class="menu__idx">05</span><span data-i18n="nav.contact">Contact</span></a>
+    </nav>
+    <div class="menu__foot">
+      <a href="https://wa.me/201146164155" target="_blank" rel="noopener" dir="ltr">WhatsApp · 01146164155</a>
+      <a href="https://t.me/YHdevelopment" target="_blank" rel="noopener" dir="ltr">t.me/YHdevelopment</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- ═════════════ HERO ═════════════ -->
+    <section class="hero" id="hero" data-section="hero" aria-labelledby="heroName">
+      <div class="hero__glow" id="heroGlow" aria-hidden="true"></div>
+
+      <!-- giant word: back layer (behind the portrait) -->
+      <div class="hero__word" id="heroWord" aria-hidden="true">
+        <span class="hero__word-text" data-i18n="hero.word">PORTFOLIO</span>
+      </div>
+
+      <figure class="hero__figure" id="heroFigure">
+        <picture>
+          <source type="image/webp" srcset="public/photo/yousef-cutout.webp">
+          <img src="public/photo/yousef-cutout.png" alt="Portrait of Yousef Harby" width="959" height="1152" fetchpriority="high" decoding="async">
+        </picture>
+      </figure>
+
+      <div class="hero__grid">
+        <div class="hero__intro">
+          <p class="hero__hello" data-i18n="hero.hello">Hello, I'm</p>
+          <h1 class="hero__name" id="heroName">
+            <span class="hero__name-line" data-split="chars" data-i18n="hero.name1">YOUSEF</span>
+            <span class="hero__name-line" data-split="chars" data-i18n="hero.name2">HARBY</span>
+          </h1>
+          <p class="hero__role">
+            <span data-i18n="hero.role1">FULL-STACK PROGRAMMER &amp; MEDIA BUYER</span>
+            <span data-i18n="hero.role2">GRAPHIC DESIGNER</span>
+          </p>
+          <p class="hero__bio" data-i18n="hero.bio">I take any brand from zero to scale, alone — website, store, branding, ads and order automation. No extra team needed: I'm your one-person online department.</p>
+          <p class="tag tag--pulse">
+            <span class="tag__dot" aria-hidden="true"></span>
+            <span data-i18n="hero.tag">AVAILABLE WORLDWIDE</span>
+          </p>
+        </div>
+
+        <div class="hero__aside">
+          <p class="hero__note">
+            <span class="hero__note-icon" aria-hidden="true"><svg><use href="#i-spark"/></svg></span>
+            <span data-i18n="hero.note">Turning ideas into brands that sell.</span>
+          </p>
+
+          <!-- [EDIT] Hero counters — replace data-count="0" with your real numbers
+               and delete the data-placeholder attribute (the [EDIT] chip disappears). -->
+          <ul class="stats" id="heroStats">
+            <li class="stat">
+              <p class="stat__value"><span class="stat__num" data-count="0" data-placeholder>00</span><span class="stat__plus">+</span></p>
+              <p class="stat__label"><span data-i18n="hero.stat1">YEARS EXPERIENCE</span><span class="edit-chip">[EDIT]</span></p>
+            </li>
+            <li class="stat">
+              <p class="stat__value"><span class="stat__num" data-count="0" data-placeholder>00</span><span class="stat__plus">+</span></p>
+              <p class="stat__label"><span data-i18n="hero.stat2">PROJECTS COMPLETED</span><span class="edit-chip">[EDIT]</span></p>
+            </li>
+            <li class="stat">
+              <p class="stat__value"><span class="stat__num" data-count="0" data-placeholder>00</span><span class="stat__plus">+</span></p>
+              <p class="stat__label"><span data-i18n="hero.stat3">HAPPY CLIENTS</span><span class="edit-chip">[EDIT]</span></p>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#work" aria-label="Scroll to projects">
+        <span data-i18n="hero.scroll">SCROLL</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ═════════════ MARQUEE ═════════════ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marqueeTrack">
+        <div class="marquee__group">
+          <span>Full-stack development</span><svg><use href="#i-spark"/></svg>
+          <span>E-commerce</span><svg><use href="#i-spark"/></svg>
+          <span>Media buying</span><svg><use href="#i-spark"/></svg>
+          <span>Graphic design</span><svg><use href="#i-spark"/></svg>
+          <span>Telegram bots</span><svg><use href="#i-spark"/></svg>
+          <span>Branding</span><svg><use href="#i-spark"/></svg>
+          <span>Order automation</span><svg><use href="#i-spark"/></svg>
+        </div>
+        <div class="marquee__group">
+          <span>Full-stack development</span><svg><use href="#i-spark"/></svg>
+          <span>E-commerce</span><svg><use href="#i-spark"/></svg>
+          <span>Media buying</span><svg><use href="#i-spark"/></svg>
+          <span>Graphic design</span><svg><use href="#i-spark"/></svg>
+          <span>Telegram bots</span><svg><use href="#i-spark"/></svg>
+          <span>Branding</span><svg><use href="#i-spark"/></svg>
+          <span>Order automation</span><svg><use href="#i-spark"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═════════════ SELECTED PROJECTS ═════════════ -->
+    <section class="work" id="work" data-section="work" aria-labelledby="workTitle">
+      <div class="work__head">
+        <h2 class="section-title" id="workTitle" data-split="words" data-i18n="work.title">SELECTED PROJECTS</h2>
+        <span class="hairline" aria-hidden="true"></span>
+        <button class="link-arrow" type="button" id="workAll">
+          <span data-i18n="work.all">VIEW ALL PROJECTS</span>
+          <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+        </button>
+      </div>
+
+      <div class="work__stage">
+        <div class="work__ghost" aria-hidden="true"><span id="workGhost">01</span></div>
+        <div class="work__track" id="workTrack">
+          <noscript>
+            <ul class="work__noscript">
+              <li><a href="https://sedrastores.com">01 — Sedra Store</a></li>
+              <li><a href="https://youdefharby407-blip.github.io/Sedra-Store/">02 — Sedra Stores — Luxury Concept</a></li>
+              <li><a href="https://yousefharby.github.io/yours/">03 — YOURS Beauty Treatment</a></li>
+              <li><a href="https://youdefharby407-blip.github.io/Om-nour/">04 — Om Nour — Luxury Herbs</a></li>
+              <li><a href="https://yousefharby.github.io/Zmls/">05 — 27 Juniors</a></li>
+              <li><a href="https://youdefharby407-blip.github.io/Yousef-X-Venom/">06 — Yousef × Venom</a></li>
+              <li><a href="https://youdefharby407-blip.github.io/My-Portfolio/">07 — Portfolio v1</a></li>
+              <li><a href="https://youdefharby407-blip.github.io/My-Protifolio-3/">08 — Portfolio v3</a></li>
+            </ul>
+          </noscript>
+        </div>
+      </div>
+
+      <div class="work__foot" aria-hidden="true">
+        <span class="work__count"><b id="workCur">01</b><i>/</i><span id="workTotal">08</span></span>
+        <div class="work__progress"><i id="workProgress"></i></div>
+        <span class="work__hint" data-i18n="work.hint">SCROLL TO EXPLORE</span>
+      </div>
+    </section>
+
+    <!-- ═════════════ SYSTEMS & AUTOMATION ═════════════ -->
+    <section class="systems" id="systems" data-section="systems" aria-labelledby="systemsTitle">
+      <div class="section-head">
+        <p class="eyebrow"><span class="eyebrow__idx">09—11</span><span data-i18n="sys.eyebrow">SYSTEMS &amp; AUTOMATION</span></p>
+        <h2 class="section-title section-title--xl" id="systemsTitle" data-split="words" data-i18n="sys.title">YOUR STORE, ON AUTOPILOT</h2>
+        <p class="section-lead" data-i18n="sys.lead">Websites are only half the job. I wire the part that runs after the sale — orders, notifications and the numbers behind them.</p>
+      </div>
+
+      <!-- 09 + 10 — Telegram order bots -->
+      <div class="sys-row sys-row--bots">
+        <div class="sys-copy">
+          <p class="sys-num">09 <i>+</i> 10</p>
+          <h3 class="sys-title" data-split="words" data-i18n="sys.bots.title">TELEGRAM ORDER BOTS</h3>
+          <p class="sys-text" data-i18n="sys.bots.copy">Every order lands in your Telegram instantly — name, products, totals, shipping, payment, timestamp.</p>
+          <ul class="sys-list">
+            <li data-i18n="sys.bots.l1">Product image and order number</li>
+            <li data-i18n="sys.bots.l2">Customer name, phone and address</li>
+            <li data-i18n="sys.bots.l3">Items, quantities, shipping and total</li>
+            <li data-i18n="sys.bots.l4">Payment method and timestamp</li>
+          </ul>
+          <p class="sys-note"><svg aria-hidden="true"><use href="#i-spark"/></svg><span data-i18n="sys.bots.note">No dashboard to check. No order left behind.</span></p>
+        </div>
+
+        <div class="sys-devices">
+          <!-- 09 — Telegram desktop window (Sedra Store bot) -->
+          <figure class="tg tg--desktop" data-tg style="--bl:18.259%;--bt:7.223%;--bw:44.480%;--bh:85.666%;--brx:3.103%;--bry:1.713%">
+            <div class="tg__window">
+              <div class="tg__chrome" aria-hidden="true"><i></i><i></i><i></i><span>Telegram — Sedra store bot</span></div>
+              <div class="tg__screen">
+                <picture>
+                  <source type="image/webp" srcset="public/systems/09-telegram-sedra.webp">
+                  <img src="public/systems/09-telegram-sedra.jpg" alt="Telegram bot message with a new Sedra Store order: product photo, customer details, totals, shipping, payment method and time" width="942" height="886" loading="lazy" decoding="async">
+                </picture>
+                <img class="tg__empty" src="public/systems/09-telegram-sedra-empty.webp" alt="" aria-hidden="true" width="942" height="886" loading="lazy" decoding="async">
+                <img class="tg__bubble" src="public/systems/09-telegram-sedra-bubble.webp" alt="" aria-hidden="true" width="419" height="759" loading="lazy" decoding="async">
+                <div class="tg__toast" aria-hidden="true">
+                  <span class="tg__toast-icon"><svg><use href="#i-telegram"/></svg></span>
+                  <span class="tg__toast-text"><b>Sedra store bot</b><em data-i18n="sys.toast">New order received</em></span>
+                  <span class="tg__toast-dot"></span>
+                </div>
+              </div>
+            </div>
+            <figcaption><span class="idx">09</span><span data-i18n="sys.fig1">Sedra Store — order bot</span></figcaption>
+          </figure>
+
+          <!-- 10 — phone (Om Nour bot) -->
+          <figure class="tg tg--phone" data-tg style="--bl:2.653%;--bt:49.141%;--bw:85.240%;--bh:42.969%;--brx:2.724%;--bry:2.545%">
+            <div class="phone">
+              <div class="phone__island" aria-hidden="true"></div>
+              <div class="tg__screen">
+                <picture>
+                  <source type="image/webp" srcset="public/systems/10-telegram-omnour.webp">
+                  <img src="public/systems/10-telegram-omnour.jpg" alt="Telegram bot message with a new Om Nour order: customer, address, items, total, payment method and time" width="603" height="1280" loading="lazy" decoding="async">
+                </picture>
+                <img class="tg__empty" src="public/systems/10-telegram-omnour-empty.webp" alt="" aria-hidden="true" width="603" height="1280" loading="lazy" decoding="async">
+                <img class="tg__bubble" src="public/systems/10-telegram-omnour-bubble.webp" alt="" aria-hidden="true" width="514" height="550" loading="lazy" decoding="async">
+                <div class="tg__toast" aria-hidden="true">
+                  <span class="tg__toast-icon"><svg><use href="#i-telegram"/></svg></span>
+                  <span class="tg__toast-text"><b>Om nour sales</b><em data-i18n="sys.toast">New order received</em></span>
+                  <span class="tg__toast-dot"></span>
+                </div>
+              </div>
+            </div>
+            <figcaption><span class="idx">10</span><span data-i18n="sys.fig2">Om Nour — order bot</span></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- 11 — admin dashboard -->
+      <div class="sys-row sys-row--dash">
+        <div class="sys-copy">
+          <p class="sys-num">11</p>
+          <h3 class="sys-title" data-split="words" data-i18n="sys.dash.title">ADMIN DASHBOARD</h3>
+          <p class="sys-text" data-i18n="sys.dash.copy">Own your data: visitors, funnel, conversion, best-selling designs, top governorates.</p>
+          <ul class="sys-list">
+            <li data-i18n="sys.dash.l1">Traffic and page views by section</li>
+            <li data-i18n="sys.dash.l2">Funnel from visit to order</li>
+            <li data-i18n="sys.dash.l3">Best-selling products and revenue</li>
+            <li data-i18n="sys.dash.l4">Orders by governorate</li>
+          </ul>
+          <p class="sys-note"><svg aria-hidden="true"><use href="#i-spark"/></svg><span data-i18n="sys.dash.note">Live numbers from the Sedra Store dashboard.</span></p>
+        </div>
+
+        <div class="dash">
+          <div class="dash__window">
+            <div class="browser__bar" aria-hidden="true">
+              <i></i><i></i><i></i>
+              <span class="browser__url">sedrastores.com/admin.html#analytics</span>
+            </div>
+            <div class="browser__view">
+              <picture>
+                <source type="image/webp" srcset="public/systems/11-sedra-dashboard-800.webp 800w, public/systems/11-sedra-dashboard.webp 1265w" sizes="(max-width: 900px) 92vw, 58vw">
+                <img src="public/systems/11-sedra-dashboard.jpg" alt="Sedra Store admin dashboard showing visits, page views, order-form opens, orders, conversion rate, top products and orders by governorate" width="1265" height="897" loading="lazy" decoding="async">
+              </picture>
+            </div>
+          </div>
+
+          <ul class="dash__stats" id="dashStats">
+            <li><span class="dash__num" data-count="9.5" data-decimals="1" data-suffix="K+">9.5K+</span><span class="dash__label" data-i18n="sys.dash.s1">VISITORS</span></li>
+            <li><span class="dash__num" data-count="180" data-decimals="0" data-suffix="+">180+</span><span class="dash__label" data-i18n="sys.dash.s2">ORDERS</span></li>
+            <li><span class="dash__num" data-count="330" data-decimals="0" data-suffix="+">330+</span><span class="dash__label" data-i18n="sys.dash.s3">CHECKOUT-FORM OPENS</span></li>
+            <li><span class="dash__num" data-count="1.9" data-decimals="1" data-suffix="%">1.9%</span><span class="dash__label" data-i18n="sys.dash.s4">CONVERSION</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═════════════ SERVICES ═════════════ -->
+    <section class="services" id="services" data-section="services" aria-labelledby="servicesTitle">
+      <div class="section-head">
+        <p class="eyebrow"><span class="eyebrow__idx">01—05</span><span data-i18n="srv.eyebrow">WHAT I DO</span></p>
+        <h2 class="section-title section-title--xl" id="servicesTitle" data-split="words" data-i18n="srv.title">ONE PERSON. FIVE DEPARTMENTS.</h2>
+        <p class="section-lead" data-i18n="srv.lead">Most brands hire a developer, a designer, a media buyer and someone to connect it all. I do all of it — so nothing gets lost between people.</p>
+      </div>
+
+      <ol class="services__list">
+        <li class="service" data-reveal>
+          <span class="service__idx">01</span>
+          <span class="service__icon" aria-hidden="true"><svg><use href="#i-code"/></svg></span>
+          <h3 class="service__title" data-i18n="srv.1.t">Web Development &amp; E-commerce</h3>
+          <div class="service__more">
+            <p class="service__desc" data-i18n="srv.1.d">Fast, responsive websites and stores built to sell: landing pages, catalogues, carts, checkout and admin dashboards.</p>
+            <ul class="service__tags">
+              <li data-i18n="srv.1.a">Landing pages</li>
+              <li data-i18n="srv.1.b">Online stores</li>
+              <li data-i18n="srv.1.c">Dashboards</li>
+            </ul>
+          </div>
+        </li>
+        <li class="service" data-reveal>
+          <span class="service__idx">02</span>
+          <span class="service__icon" aria-hidden="true"><svg><use href="#i-megaphone"/></svg></span>
+          <h3 class="service__title" data-i18n="srv.2.t">Media Buying / Performance Ads</h3>
+          <div class="service__more">
+            <p class="service__desc" data-i18n="srv.2.d">Meta campaigns built around the funnel: creative, targeting, testing and budget aimed at orders, not clicks.</p>
+            <ul class="service__tags">
+              <li data-i18n="srv.2.a">Campaign setup</li>
+              <li data-i18n="srv.2.b">Ad creatives</li>
+              <li data-i18n="srv.2.c">Testing &amp; reporting</li>
+            </ul>
+          </div>
+        </li>
+        <li class="service" data-reveal>
+          <span class="service__idx">03</span>
+          <span class="service__icon" aria-hidden="true"><svg><use href="#i-pen"/></svg></span>
+          <h3 class="service__title" data-i18n="srv.3.t">Graphic Design &amp; Branding</h3>
+          <div class="service__more">
+            <p class="service__desc" data-i18n="srv.3.d">Visual identity and ad creatives that make a brand look expensive: logos, social designs and product visuals.</p>
+            <ul class="service__tags">
+              <li data-i18n="srv.3.a">Logo &amp; identity</li>
+              <li data-i18n="srv.3.b">Social designs</li>
+              <li data-i18n="srv.3.c">Ad creatives</li>
+            </ul>
+          </div>
+        </li>
+        <li class="service" data-reveal>
+          <span class="service__idx">04</span>
+          <span class="service__icon" aria-hidden="true"><svg><use href="#i-bot"/></svg></span>
+          <h3 class="service__title" data-i18n="srv.4.t">Telegram Bots &amp; Order Automation</h3>
+          <div class="service__more">
+            <p class="service__desc" data-i18n="srv.4.d">Bots that send every order to your phone the second it is placed — with the product image, customer data, totals, shipping, payment and time.</p>
+            <ul class="service__tags">
+              <li data-i18n="srv.4.a">Order bots</li>
+              <li data-i18n="srv.4.b">Instant notifications</li>
+              <li data-i18n="srv.4.c">24/7 automation</li>
+            </ul>
+          </div>
+        </li>
+        <li class="service service--featured" data-reveal>
+          <span class="service__idx">05</span>
+          <span class="service__icon" aria-hidden="true"><svg><use href="#i-rocket"/></svg></span>
+          <h3 class="service__title" data-i18n="srv.5.t">Full Brand Launch (zero → online)</h3>
+          <div class="service__more">
+            <p class="service__desc" data-i18n="srv.5.d">The whole package from one person: brand, website, store, ads and automation. No agency, no handoffs, no lost weeks.</p>
+            <ul class="service__tags">
+              <li data-i18n="srv.5.a">Brand identity</li>
+              <li data-i18n="srv.5.b">Website &amp; store</li>
+              <li data-i18n="srv.5.c">Ads &amp; automation</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ═════════════ SKILLS · PROCESS · QUOTE ═════════════ -->
+    <section class="about" id="about" data-section="about" aria-label="Skills, process and philosophy">
+      <div class="about__grid">
+        <div class="about__col about__col--skills">
+          <h2 class="section-title" data-split="words" data-i18n="about.skills">SKILLS &amp; TOOLS</h2>
+          <div class="skills">
+            <h3 class="skills__group" data-i18n="sk.g1">DEVELOPMENT</h3>
+            <ul class="chips">
+              <li>HTML / CSS / JS</li><li>React</li><li>Node.js</li><li>Firebase</li><li>REST APIs</li><li>Git &amp; GitHub</li>
+            </ul>
+            <h3 class="skills__group" data-i18n="sk.g2">E-COMMERCE &amp; AUTOMATION</h3>
+            <ul class="chips">
+              <li>Telegram Bot API</li><li data-i18n="sk.order">Order systems</li><li data-i18n="sk.pay">Payment integration</li><li>WhatsApp Business</li>
+            </ul>
+            <h3 class="skills__group" data-i18n="sk.g3">DESIGN</h3>
+            <ul class="chips">
+              <li>Figma</li><li>Photoshop</li><li>Illustrator</li><li data-i18n="sk.ui">UI / UX</li><li data-i18n="sk.brand">Branding</li>
+            </ul>
+            <h3 class="skills__group" data-i18n="sk.g4">GROWTH</h3>
+            <ul class="chips">
+              <li>Meta Ads</li><li data-i18n="sk.media">Media buying</li><li data-i18n="sk.seo">SEO basics</li><li data-i18n="sk.analytics">Analytics</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="about__col about__col--process">
+          <h2 class="section-title" data-split="words" data-i18n="about.process">ZERO TO BRAND</h2>
+          <ol class="process" id="process">
+            <li class="process__step">
+              <span class="process__num">01</span>
+              <span class="process__icon" aria-hidden="true"><svg><use href="#i-search"/></svg></span>
+              <div class="process__body">
+                <h3 data-i18n="pr.1.t">DISCOVER</h3>
+                <p data-i18n="pr.1.d">Goals, audience, offer and the numbers that matter.</p>
+              </div>
+            </li>
+            <li class="process__step">
+              <span class="process__num">02</span>
+              <span class="process__icon" aria-hidden="true"><svg><use href="#i-diamond"/></svg></span>
+              <div class="process__body">
+                <h3 data-i18n="pr.2.t">BRAND &amp; DESIGN</h3>
+                <p data-i18n="pr.2.d">Identity, visuals and a storefront that looks premium.</p>
+              </div>
+            </li>
+            <li class="process__step">
+              <span class="process__num">03</span>
+              <span class="process__icon" aria-hidden="true"><svg><use href="#i-code"/></svg></span>
+              <div class="process__body">
+                <h3 data-i18n="pr.3.t">BUILD</h3>
+                <p data-i18n="pr.3.d">Website, store, checkout and admin — fast and mobile-first.</p>
+              </div>
+            </li>
+            <li class="process__step">
+              <span class="process__num">04</span>
+              <span class="process__icon" aria-hidden="true"><svg><use href="#i-megaphone"/></svg></span>
+              <div class="process__body">
+                <h3 data-i18n="pr.4.t">LAUNCH ADS</h3>
+                <p data-i18n="pr.4.d">Campaigns, creatives and testing aimed at orders.</p>
+              </div>
+            </li>
+            <li class="process__step">
+              <span class="process__num">05</span>
+              <span class="process__icon" aria-hidden="true"><svg><use href="#i-rocket"/></svg></span>
+              <div class="process__body">
+                <h3 data-i18n="pr.5.t">AUTOMATE &amp; SCALE</h3>
+                <p data-i18n="pr.5.d">Telegram bots, dashboards and the data to keep growing.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="quote" aria-label="Quote">
+          <svg class="quote__mark" aria-hidden="true" viewBox="0 0 64 48"><path d="M0 48V28.8C0 12.8 9.6 2.4 28.8 0l2.4 7.2C20.8 9.6 16 15.2 16 24h12v24H0zm33.6 0V28.8C33.6 12.8 43.2 2.4 62.4 0l2.4 7.2C54.4 9.6 49.6 15.2 49.6 24h12v24H33.6z"/></svg>
+          <blockquote class="quote__text" data-i18n="quote.text">You don't need a bigger team. You need one person who can build it, brand it, sell it — and automate it.</blockquote>
+          <p class="quote__sign" aria-hidden="true">Yousef</p>
+          <a class="quote__cta" href="#contact">
+            <span data-i18n="quote.cta">LET'S CREATE SOMETHING GREAT TOGETHER.</span>
+            <svg aria-hidden="true"><use href="#i-spark"/></svg>
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ═════════════ CONTACT ═════════════ -->
+    <section class="contact" id="contact" data-section="contact" aria-labelledby="contactTitle">
+      <div class="contact__grid">
+        <div class="contact__intro">
+          <h2 class="contact__title" id="contactTitle">
+            <span class="contact__title-line" data-split="words" data-i18n="ct.title1">LET'S WORK</span>
+            <span class="contact__title-line" data-split="words" data-i18n="ct.title2">TOGETHER</span>
+            <svg class="spark" aria-hidden="true"><use href="#i-spark"/></svg>
+          </h2>
+          <p class="contact__lead" data-i18n="ct.lead">I'm currently open for new projects and collaborations. Tell me about your brand and I'll take it from zero to online.</p>
+          <p class="tag tag--pulse tag--red">
+            <span class="tag__dot" aria-hidden="true"></span>
+            <span data-i18n="top.status">AVAILABLE FOR FREELANCE</span>
+          </p>
+        </div>
+
+        <ul class="contact__list">
+          <li>
+            <a href="https://wa.me/201146164155" target="_blank" rel="noopener" data-cursor="link">
+              <span class="contact__icon" aria-hidden="true"><svg><use href="#i-whatsapp"/></svg></span>
+              <span class="contact__label">WhatsApp</span>
+              <span class="contact__value" dir="ltr">01146164155</span>
+              <svg class="contact__arrow" aria-hidden="true"><use href="#i-arrow-ne"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="tel:+201146164155" data-cursor="link">
+              <span class="contact__icon" aria-hidden="true"><svg><use href="#i-phone"/></svg></span>
+              <span class="contact__label" data-i18n="ct.phone">Phone</span>
+              <span class="contact__value" dir="ltr">01146164155</span>
+              <svg class="contact__arrow" aria-hidden="true"><use href="#i-arrow-ne"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://t.me/YHdevelopment" target="_blank" rel="noopener" data-cursor="link">
+              <span class="contact__icon" aria-hidden="true"><svg><use href="#i-telegram"/></svg></span>
+              <span class="contact__label">Telegram</span>
+              <span class="contact__value" dir="ltr">t.me/YHdevelopment</span>
+              <svg class="contact__arrow" aria-hidden="true"><use href="#i-arrow-ne"/></svg>
+            </a>
+          </li>
+          <li class="contact__static">
+            <span class="contact__icon" aria-hidden="true"><svg><use href="#i-globe"/></svg></span>
+            <span class="contact__label" data-i18n="ct.location">Location</span>
+            <span class="contact__value" data-i18n="ct.locationValue">Egypt — working worldwide</span>
+          </li>
+        </ul>
+
+        <div class="contact__visual" aria-hidden="true">
+          <div class="laptop">
+            <div class="laptop__screen">
+              <div class="browser__bar"><i></i><i></i><i></i><span class="browser__url">sedrastores.com</span></div>
+              <div class="browser__view">
+                <picture>
+                  <source type="image/webp" srcset="public/work/01-sedra-store-live-800.webp 800w, public/work/01-sedra-store-live.webp 1265w" sizes="(max-width: 900px) 86vw, 40vw">
+                  <img src="public/work/01-sedra-store-live.jpg" alt="" width="1265" height="897" loading="lazy" decoding="async">
+                </picture>
+              </div>
+            </div>
+            <div class="laptop__base"><i></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ───────────── footer ───────────── -->
+  <footer class="footer">
+    <div class="footer__top">
+      <a class="footer__brand" href="#top" aria-label="Yousef Harby — back to top">
+        <svg class="mark" aria-hidden="true"><use href="#i-yh"/></svg>
+        <span>YOUSEF HARBY</span>
+      </a>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#work" data-i18n="nav.work">Work</a>
+        <a href="#systems" data-i18n="nav.systems">Systems</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="footer__social">
+        <a href="https://wa.me/201146164155" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-whatsapp"/></svg></a>
+        <a href="https://t.me/YHdevelopment" target="_blank" rel="noopener" aria-label="Telegram"><svg><use href="#i-telegram"/></svg></a>
+      </div>
+    </div>
+
+    <p class="footer__word" aria-hidden="true" data-split="chars" data-i18n="ft.word">YOUSEF HARBY</p>
+
+    <div class="footer__bottom">
+      <p>© <span id="year">2026</span> Yousef Harby. <span data-i18n="ft.rights">All rights reserved.</span></p>
+      <p data-i18n="ft.made">Designed &amp; built by Yousef Harby</p>
+      <a class="footer__up" href="#top"><span data-i18n="ft.top">BACK TO TOP</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </footer>
+
+  <!-- ───────────── floating WhatsApp ───────────── -->
+  <a class="wa-float" href="https://wa.me/201146164155" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" data-magnetic>
+    <span class="wa-float__ring" aria-hidden="true"></span>
+    <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+    <span class="wa-float__tip" data-i18n="wa.tip">Chat on WhatsApp</span>
+  </a>
+
+  <!-- ───────────── case-study overlay ───────────── -->
+  <div class="case" id="case" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="caseTitle">
+    <div class="case__backdrop" id="caseBackdrop"></div>
+    <div class="case__panel" id="casePanel" data-lenis-prevent>
+      <header class="case__top">
+        <span class="case__counter"><b id="caseIndex">01</b><i>/</i><span id="caseTotal">08</span></span>
+        <button class="case__close" id="caseClose" type="button" aria-label="Close case study" data-i18n-aria="a11y.close">
+          <span data-i18n="case.close">CLOSE</span>
+          <svg aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </header>
+
+      <div class="case__body">
+        <div class="case__media">
+          <div class="browser browser--case">
+            <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url" id="caseUrl">sedrastores.com</span><span class="browser__live" id="caseLive">LIVE</span></div>
+            <div class="browser__view" id="caseView">
+              <img id="caseImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" width="1265" height="897" decoding="async">
+            </div>
+          </div>
+        </div>
+
+        <div class="case__info">
+          <p class="case__kicker"><span id="caseCat"></span><span class="case__kicker-year"><i>·</i><span id="caseYear"></span></span></p>
+          <h2 class="case__title" id="caseTitle"></h2>
+          <p class="case__tagline" id="caseTagline"></p>
+
+          <h3 class="case__label" data-i18n="case.built">WHAT I BUILT</h3>
+          <p class="case__text" id="caseBuilt"></p>
+
+          <h3 class="case__label" data-i18n="case.features">FEATURES</h3>
+          <ul class="case__features" id="caseFeatures"></ul>
+
+          <h3 class="case__label" data-i18n="case.tech">TECH &amp; STACK</h3>
+          <ul class="chips chips--red" id="caseTech"></ul>
+
+          <div class="case__actions">
+            <a class="btn btn--red" id="caseVisit" href="#" target="_blank" rel="noopener">
+              <span data-i18n="case.visit">VISIT SITE</span>
+              <svg aria-hidden="true"><use href="#i-arrow-ne"/></svg>
+            </a>
+            <div class="case__nav">
+              <button type="button" id="casePrev" aria-label="Previous project"><svg aria-hidden="true"><use href="#i-arrow-left"/></svg><span data-i18n="case.prev">PREV</span></button>
+              <button type="button" id="caseNext"><span data-i18n="case.next">NEXT</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ───────────── scripts ───────────── -->
+  <script defer src="public/vendor/gsap.min.js"></script>
+  <script defer src="public/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="public/vendor/lenis.min.js"></script>
+  <script type="module" src="src/js/main.js"></script>
+  <script>
+    /* Safety net: if the module never boots, drop the preloader anyway. */
+    setTimeout(function () { document.documentElement.classList.remove('is-loading'); }, 7000);
+  </script>
+</body>
+</html>
